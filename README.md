@@ -1,6 +1,10 @@
 # Morvan Hub V1 — intégration Supabase
 
-Le parcours connecté Explorer/Pro est décrit dans [SUPABASE-INTEGRATION.md](SUPABASE-INTEGRATION.md) : audit, rôles, migrations, configuration et tests. Commencer à la **racine du dépôt** avec `npm ci` puis `npm run dev`. Sans projet Supabase configuré, le site indique explicitement que la connexion est indisponible. Aucun déploiement n'est réalisé par cette modification.
+> L'identité visible du site est désormais **Bourgogne Explorer**, **Bourgogne Pro** et **Bourgogne Hub** (PR n° 13). Le dépôt et les identifiants techniques gardent le nom Morvan Hub.
+
+Le parcours connecté Explorer/Pro est décrit dans [SUPABASE-INTEGRATION.md](SUPABASE-INTEGRATION.md) : audit, rôles, migrations, configuration et tests. Le projet Supabase est créé et ses migrations sont appliquées ; l'état du projet est résumé dans [ETAT-PROJET-V1.md](ETAT-PROJET-V1.md). Les fonctions ajoutées depuis sont documentées dans `platform/supabase/` : [photos des propositions](platform/supabase/PHOTOS.md), [mises à jour des établissements vérifiés](platform/supabase/VERIFIED-PLACE-UPDATES.md), [demandes de réservation](platform/supabase/RESERVATIONS.md) et [livrets d'accueil](platform/supabase/WELCOME-BOOKS.md).
+
+Commencer à la **racine du dépôt** avec `npm ci` puis `npm run dev`. Sans configuration Supabase dans `.env.local`, le site indique explicitement que la connexion est indisponible. Aucun frontend hébergé n'est déployé.
 
 Les instructions historiques ci-dessous concernent le démonstrateur du 20 octobre. Le nouveau parcours nécessite la compilation décrite ci-dessus ; les anciennes instructions de lancement direct ne s'appliquent plus aux entrées Explorer et Pro.
 

@@ -1,8 +1,21 @@
-# Morvan Hub — état du 25 octobre 2026
+# Morvan Hub — état du 30 novembre 2026
 
-Le code Explorer/Pro utilise désormais un client Supabase, un parcours de contribution authentifié et des migrations de lieux/contributions avec droits en base. Voir [SUPABASE-INTEGRATION.md](SUPABASE-INTEGRATION.md) pour le périmètre, les tests et la configuration restante.
+Le projet Supabase est créé et relié au dépôt. Les sept migrations de `platform/supabase/migrations` y sont appliquées, d'après les PR qui les ont introduites (n° 7 à 15) : noyau, lieux et contributions, photos des propositions, mises à jour des établissements vérifiés, demandes de réservation, livrets d'accueil et photos des livrets.
 
-**Aucun projet Supabase n'existe encore et aucun déploiement n'est effectué.** La prévisualisation PageShare protégée reste inchangée. L'état historique ci-dessous décrit la démonstration du 20 octobre, avant cette intégration.
+Fonctions intégrées à `main` le 27 novembre 2026 (PR n° 8 à 15) :
+
+- identifiants de migrations alignés sur l'historique Supabase (#8) ;
+- photos des propositions de lieux, stockées dans un bucket privé — [PHOTOS.md](platform/supabase/PHOTOS.md) (#9) ;
+- mises à jour directes des établissements vérifiés — [VERIFIED-PLACE-UPDATES.md](platform/supabase/VERIFIED-PLACE-UPDATES.md) (#10) ;
+- demandes de réservation de table et de séjour — [RESERVATIONS.md](platform/supabase/RESERVATIONS.md) (#11) ;
+- espace particulier distinct de la réception Pro (#12) ;
+- identité visible Bourgogne Explorer, Bourgogne Pro et Bourgogne Hub ; le nom du dépôt et les identifiants techniques restent inchangés (#13) ;
+- livrets d'accueil modifiables et leur version publique — [WELCOME-BOOKS.md](platform/supabase/WELCOME-BOOKS.md) (#14) ;
+- photos des livrets et lien « Consulter le livret d'accueil » depuis les fiches d'hébergement (#15).
+
+**Aucun frontend hébergé n'est déployé.** La prévisualisation PageShare protégée reste inchangée. Restent notamment à réaliser : la recette avec des comptes réels distincts (contributeur, réviseur, gestionnaire), une interface pour la vérification administrative des établissements, et les conditions de fin de V1 listées plus bas. Voir [SUPABASE-INTEGRATION.md](SUPABASE-INTEGRATION.md) pour la configuration et les tests.
+
+L'état historique ci-dessous décrit la démonstration du 20 octobre, avant l'intégration Supabase.
 
 ---
 

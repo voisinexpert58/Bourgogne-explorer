@@ -2,6 +2,8 @@
 
 ## État réel
 
+**Actualisation du 30 novembre 2026 :** les PR n° 8 à 15 sont fusionnées. Cinq migrations s'ajoutent aux deux premières et sont appliquées au projet configuré, d'après les PR qui les ont introduites : `20261029150521_contribution_photos`, `20261029160247_verified_place_updates`, `20261030090316_reservation_requests`, `20261030100932_welcome_books` et `20261030102518_welcome_book_photos`. Leur fonctionnement et leurs limites sont décrits dans `platform/supabase/` : [PHOTOS.md](platform/supabase/PHOTOS.md), [VERIFIED-PLACE-UPDATES.md](platform/supabase/VERIFIED-PLACE-UPDATES.md), [RESERVATIONS.md](platform/supabase/RESERVATIONS.md) et [WELCOME-BOOKS.md](platform/supabase/WELCOME-BOOKS.md). Aucun frontend hébergé n'est déployé. La recette avec des comptes réels distincts reste à confirmer.
+
 **Actualisation du 27 octobre 2026 :** la PR n°7 est fusionnée. Le projet Supabase est créé et les deux migrations sont appliquées ; les tables sont vides, RLS est activée et les requêtes anonymes vers les contributions sont refusées. Le client local est configuré avec la clé publique. La prévisualisation PageShare n'a pas été republiée et conserve sa protection.
 
 L'historique distant a enregistré ces migrations sous `20261026100415_core` et `20261026100441_places_contributions`. Leur SQL a été comparé intégralement aux fichiers du dépôt (seuls les retours à la ligne et espaces de fin ont été normalisés) : il est identique. Les fichiers sont renommés pour reprendre ces identifiants canoniques, sans nouvelle migration et sans modification de la base ni de son historique. Les anciens noms étaient `20261019_001_core.sql` et `20261025_002_places_contributions.sql`. Les tests utilisent les noms canoniques ; ne pas conserver de copies sous les anciens noms dans le dossier des migrations.
@@ -123,6 +125,6 @@ supabase stop --workdir platform
 
 Le test pgTAP crée ses utilisateurs et ses propositions dans une transaction annulée à la fin. Il est destiné à une base locale jetable. Aucun lieu fictif n'est chargé par les migrations ni par un seed automatique.
 
-Une validation sur le futur projet reste requise pour la confirmation d'e-mail, les paramètres Auth et les vraies réponses PostgREST. L'absence de ce projet est un prérequis de configuration, pas un déploiement effectué.
+Une validation sur le projet distant reste requise pour la confirmation d'e-mail, les paramètres Auth et les vraies réponses PostgREST.
 
 Références de conception : [clés API Supabase](https://supabase.com/docs/guides/getting-started/api-keys), [RLS et privilèges](https://supabase.com/docs/guides/database/postgres/row-level-security).
