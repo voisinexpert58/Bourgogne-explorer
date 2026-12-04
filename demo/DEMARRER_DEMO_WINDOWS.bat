@@ -12,8 +12,11 @@ if not exist node_modules (
   pause
   exit /b 1
 )
-echo Explorer : http://localhost:5173/index.html
-echo Pro : http://localhost:5173/pro.html
+echo Explorer : http://127.0.0.1:5173/index.html
+echo Pro : http://127.0.0.1:5173/pro.html
+echo Espace particulier : http://127.0.0.1:5173/particulier.html
+echo Reservations recues : http://127.0.0.1:5173/reservations.html
+echo Livrets d'accueil : http://127.0.0.1:5173/livrets.html
 echo Voir SUPABASE-INTEGRATION.md pour configurer la connexion.
 call npm run dev -- --port 5173 --strictPort
 pause

@@ -1,11 +1,15 @@
 BOURGOGNE EXPLORER ET BOURGOGNE PRO — V1
 
-Les entrées utilisent maintenant le client Supabase et nécessitent Vite.
+Les pages utilisent le client Supabase et nécessitent Vite.
 Le serveur Python historique ne permet pas de compiler cette intégration.
 
 Depuis le dossier parent : npm ci puis npm run dev.
-Explorer : http://localhost:5173/index.html
-Pro : http://localhost:5173/pro.html
+Explorer : http://127.0.0.1:5173/index.html
+Pro : http://127.0.0.1:5173/pro.html
+Espace particulier : http://127.0.0.1:5173/particulier.html
+Réservations reçues (Pro) : http://127.0.0.1:5173/reservations.html
+Livrets d'accueil (Pro) : http://127.0.0.1:5173/livrets.html
+Livret public : http://127.0.0.1:5173/livret.html?place=IDENTIFIANT
 
 Lire ../SUPABASE-INTEGRATION.md avant de configurer un projet Supabase.
 Le fichier ../.env.local contient seulement l'URL et la clé publique.
@@ -14,4 +18,3 @@ Aucune clé service_role ni clé secrète ne doit entrer dans le navigateur.
 Les anciens modules fictifs restent dans core/ et modules/ comme exemples.
 Le catalogue fictif d'Explorer n'est utilisé que si VITE_DEMO_MODE=true
 et qu'aucune configuration Supabase n'est renseignée.
-

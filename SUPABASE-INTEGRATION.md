@@ -69,7 +69,7 @@ npm ci
 npm run dev
 ```
 
-URL locale : `http://localhost:5173/index.html` et `http://localhost:5173/pro.html`.
+URL locales : `http://127.0.0.1:5173/index.html` (Explorer), `pro.html` (Pro), `particulier.html` (espace particulier), `reservations.html` (réservations reçues), `livrets.html` (éditeur de livrets) et `livret.html?place=…` (livret public).
 
 ```dotenv
 VITE_SUPABASE_URL=https://VOTRE-PROJET.supabase.co
@@ -83,7 +83,9 @@ Sans configuration, les deux entrées affichent « non configuré ». Pour exami
 
 Le socle optionnel `platform/apps/pro-shell` partage le même écran connecté et le même `.env.local` à la racine. Installer d'abord les dépendances de la racine, puis celles de `platform`. Configurer `VITE_EXPLORER_URL` vers Explorer si le socle est hébergé sur une origine distincte. L'usage principal recommandé pour cette étape est la compilation multipage à la racine.
 
-## Activation sur un projet Supabase à créer
+## Mise en place d'un nouvel environnement Supabase
+
+Le projet principal est déjà créé et ses migrations sont appliquées. Les étapes ci-dessous servent pour un autre environnement (test, préproduction) ou une reconstruction ; les étapes 4 à 7 restent à confirmer pour le projet principal (recette Auth avec comptes distincts).
 
 1. Créer le projet depuis le tableau de bord Supabase et conserver les identifiants de base dans un gestionnaire de secrets, hors Git et hors conversation.
 2. Utiliser Supabase CLI `2.122.0`. Depuis le dépôt, `supabase link --workdir platform --project-ref VOTRE_REFERENCE` puis `supabase db push --workdir platform --dry-run`. Vérifier l'historique du projet cible : si la migration du noyau a déjà été appliquée manuellement, réconcilier son historique avant toute application. Ne pas réexécuter aveuglément une migration contenant des créations de politiques/triggers.
