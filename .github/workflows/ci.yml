@@ -1,4 +1,4 @@
-name: Vérifications Morvan Hub V1
+name: Vérifications Bourgogne Explorer V1
 
 on:
   push:
@@ -11,13 +11,13 @@ permissions:
 jobs:
   demo-tests:
     name: Tests de démonstration et registre
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Tester Morvan Explorer et Morvan Pro
+      - name: Tester Bourgogne Explorer et Bourgogne Pro
         run: node --test demo/tests/*.test.mjs
       - name: Vérifier le catalogue de modules
         working-directory: platform
@@ -25,7 +25,7 @@ jobs:
 
   supabase-client:
     name: Client, RLS embarquée et parcours navigateur
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -40,7 +40,7 @@ jobs:
 
   platform-build:
     name: Socle Pro et module Accueil
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -54,7 +54,7 @@ jobs:
 
   supabase-database:
     name: Migrations et pgTAP dans Supabase local
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
       - uses: supabase/setup-cli@v1
