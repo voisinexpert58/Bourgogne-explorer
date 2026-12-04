@@ -1,5 +1,7 @@
 # Morvan Hub — Backlog de développement V1
 
+> **Document historique du 20 octobre 2026.** Le fichier s'appelait `Morvan-Hub-Backlog-2026-10-20.md` ; il a été renommé le 4 décembre 2026 sans autre modification. Le projet s'appelle désormais Bourgogne Explorer : les noms « Morvan Hub », « Morvan Explorer » et « Morvan Pro » ci-dessous sont ceux de l'époque.
+
 **État au 20 octobre 2026** · **Version produit : V1 en cours de construction.** Le starter technique 0.1 est un prototype inclus dans cette même V1, pas une version commerciale distincte.
 
 > Les cases cochées désignent uniquement des éléments constatés dans le starter. Les fonctionnalités production restent à réaliser. P0 = nécessaire avant lancement de l’étape, P1 = importante, P2 = évolution.
