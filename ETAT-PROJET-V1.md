@@ -1,4 +1,6 @@
-# Morvan Hub — état du 30 novembre 2026
+# Bourgogne Explorer (ex-Morvan Hub) — état du 30 novembre 2026
+
+> **4 décembre 2026 :** le dépôt GitHub `voisinexpert58/morvan-hub` a été renommé `voisinexpert58/Bourgogne-explorer` ; son historique est inchangé. La documentation a été réorganisée : nouveau [README](README.md), guide de contribution dans [GITHUB-PUBLICATION.md](GITHUB-PUBLICATION.md), ancien README du starter dans [docs/archive/](docs/archive/README-starter-2026-10-20.md). La CI est épinglée sur Ubuntu 24.04 (PR n° 17).
 
 Le projet Supabase est créé et relié au dépôt. Les sept migrations de `platform/supabase/migrations` y sont appliquées, d'après les PR qui les ont introduites (n° 7 à 15) : noyau, lieux et contributions, photos des propositions, mises à jour des établissements vérifiés, demandes de réservation, livrets d'accueil et photos des livrets.
 
@@ -9,7 +11,7 @@ Fonctions intégrées à `main` le 27 novembre 2026 (PR n° 8 à 15) :
 - mises à jour directes des établissements vérifiés — [VERIFIED-PLACE-UPDATES.md](platform/supabase/VERIFIED-PLACE-UPDATES.md) (#10) ;
 - demandes de réservation de table et de séjour — [RESERVATIONS.md](platform/supabase/RESERVATIONS.md) (#11) ;
 - espace particulier distinct de la réception Pro (#12) ;
-- identité visible Bourgogne Explorer, Bourgogne Pro et Bourgogne Hub ; le nom du dépôt et les identifiants techniques restent inchangés (#13) ;
+- identité visible Bourgogne Explorer, Bourgogne Pro et Bourgogne Hub ; les identifiants techniques gardent le nom Morvan (#13) ;
 - livrets d'accueil modifiables et leur version publique — [WELCOME-BOOKS.md](platform/supabase/WELCOME-BOOKS.md) (#14) ;
 - photos des livrets et lien « Consulter le livret d'accueil » depuis les fiches d'hébergement (#15).
 
@@ -71,8 +73,8 @@ Morvan Hub demeure en **V1**. Les étiquettes techniques telles que « starter 0
 
 ## Documents de référence
 
-- `Morvan-Hub-Backlog-2026-10-20.md` : tâches, priorités et critères de validation.
-- `README.md` : installation du starter de démonstration.
+- `Bourgogne-Explorer-Backlog-2026-10-20.md` (anciennement `Morvan-Hub-Backlog-2026-10-20.md`) : tâches, priorités et critères de validation.
+- `docs/archive/README-starter-2026-10-20.md` (anciennement dans `README.md`) : installation du starter de démonstration.
 - `COMMENCER-ICI.txt` : point d'entrée du dossier.
 
 **Cette fiche décrit le correctif du démonstrateur.** Les fonctionnalités de production sont suivies séparément dans le backlog.
